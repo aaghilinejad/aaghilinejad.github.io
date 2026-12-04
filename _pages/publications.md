@@ -10,54 +10,30 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
-<div style="margin-bottom: 2.5rem;">
-  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 1.2rem;">
+<style>
+  .journal-covers { margin: 1.2rem 0 2.5rem; }
+  .journal-covers .cover-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 20px; }
+  .journal-covers img {
+    height: 180px; width: 140px; object-fit: cover; border-radius: 4px; background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .journal-covers a:hover img { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(0,0,0,0.7); }
+</style>
 
-    <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10" target="_blank" rel="noopener noreferrer">
-      <img src="/assets/journal_covers/11500601.jpg" alt="IEEE Transactions on Biomedical Engineering"
-        style="height: 180px; width: 140px; object-fit: cover; border-radius: 4px;
-               box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-               transition: transform 0.25s ease, box-shadow 0.25s ease;"
-        onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 24px rgba(0,0,0,0.7)';"
-        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.5)';">
-    </a>
-
-    <a href="https://journals.physiology.org/journal/ajpheart" target="_blank" rel="noopener noreferrer">
-      <img src="/assets/journal_covers/ajpheart.2023.325.issue-5.largecover.jpg" alt="American Journal of Physiology"
-        style="height: 180px; width: 140px; object-fit: cover; border-radius: 4px;
-               box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-               transition: transform 0.25s ease, box-shadow 0.25s ease;"
-        onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 24px rgba(0,0,0,0.7)';"
-        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.5)';">
-    </a>
-
-    <a href="https://journals.aps.org/prfluids/" target="_blank" rel="noopener noreferrer">
-      <img src="/assets/journal_covers/fluids-icon.jpg" alt="Physical Review Fluids"
-        style="height: 180px; width: 140px; object-fit: contain; border-radius: 4px;
-               box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-               transition: transform 0.25s ease, box-shadow 0.25s ease;"
-        onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 24px rgba(0,0,0,0.7)';"
-        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.5)';">
-    </a>
-
-    <a href="https://royalsocietypublishing.org/journal/rsif" target="_blank" rel="noopener noreferrer">
-      <img src="/assets/journal_covers/m_rsif.2025.22.issue-223.cover.gif" alt="Journal of the Royal Society Interface"
-        style="height: 180px; width: 140px; object-fit: cover; border-radius: 4px;
-               box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-               transition: transform 0.25s ease, box-shadow 0.25s ease;"
-        onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 24px rgba(0,0,0,0.7)';"
-        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.5)';">
-    </a>
-
-    <a href="https://www.pnas.org/" target="_blank" rel="noopener noreferrer">
-      <img src="/assets/journal_covers/pnas.webp" alt="PNAS"
-        style="height: 180px; width: 140px; object-fit: cover; border-radius: 4px;
-               box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-               transition: transform 0.25s ease, box-shadow 0.25s ease;"
-        onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 24px rgba(0,0,0,0.7)';"
-        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.5)';">
-    </a>
-
+<div class="journal-covers">
+  <div class="cover-row">
+    <a href="https://www.pnas.org/" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/pnas.webp" alt="PNAS" loading="lazy"></a>
+    <a href="https://academic.oup.com/pnasnexus" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/pnas_nexus.jpg" alt="PNAS Nexus" loading="lazy"></a>
+    <a href="https://www.cambridge.org/core/journals/journal-of-fluid-mechanics" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/jfm.jpg" alt="Journal of Fluid Mechanics" loading="lazy"></a>
+    <a href="https://journals.aps.org/prfluids/" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/prf.png" alt="Physical Review Fluids" loading="lazy"></a>
+    <a href="https://royalsocietypublishing.org/journal/rsif" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/m_rsif.2025.22.issue-223.cover.gif" alt="Journal of the Royal Society Interface" loading="lazy"></a>
+  </div>
+  <div class="cover-row">
+    <a href="https://www.jacc.org/journal/jacc-advances" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/jacc_advances.png" alt="JACC: Advances" loading="lazy"></a>
+    <a href="https://www.nature.com/npjdigitalmed/" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/npj_digital_medicine.png" alt="npj Digital Medicine" loading="lazy"></a>
+    <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/11500601.jpg" alt="IEEE Transactions on Biomedical Engineering" loading="lazy"></a>
+    <a href="https://journals.physiology.org/journal/ajpheart" target="_blank" rel="noopener noreferrer"><img src="/assets/journal_covers/ajpheart.2023.325.issue-5.largecover.jpg" alt="American Journal of Physiology" loading="lazy"></a>
   </div>
 </div>
 
